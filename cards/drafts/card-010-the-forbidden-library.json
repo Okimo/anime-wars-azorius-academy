@@ -1,0 +1,33 @@
+{
+  "id": "card-010",
+  "name": "The Forbidden Library",
+  "status": "draft",
+  "version": "1",
+  "mana_cost": "{2}{U}",
+  "type_line": "Enchantment",
+  "oracle_text": "Whenever you cast your second spell each turn, draw a card. This ability triggers only once each turn.\nAt the beginning of your end step, if you have seven or more cards in hand, scry 1.",
+  "flavor_text": "Knowledge is power. Unauthorized knowledge is detention.",
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "color_identity": [
+    "U"
+  ],
+  "rarity": "uncommon",
+  "mechanics_notes": "Draft v1; artwork planned: AWA_010_The_Forbidden_Library.png. Art direction: Immense enchanted library with seemingly endless shelves; a student secretly reads a forbidden tome while a strict librarian watches.. Original source status: draft_needs_review.",
+  "balance_notes": "Review repetitive once-per-turn sentence for redundancy; test card advantage in spell-heavy decks.",
+  "artwork": {
+    "path": null,
+    "provenance": "Not generated. Planned filename: AWA_010_The_Forbidden_Library.png",
+    "prompt": null
+  },
+  "approval": {
+    "approved_by_user": false,
+    "date": null
+  },
+  "tags": [
+    "draft-v1",
+    "art-pending",
+    "rules-review-pending"
+  ]
+}

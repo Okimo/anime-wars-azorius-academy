@@ -1,0 +1,34 @@
+{
+  "id": "card-012",
+  "name": "Unauthorized Transformation",
+  "status": "draft",
+  "version": "1",
+  "mana_cost": "{1}{W}{U}",
+  "type_line": "Instant",
+  "oracle_text": "Exile target creature. Its controller creates a 1/1 white Human Soldier creature token.",
+  "flavor_text": "Your final form has not been approved by the student council.",
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "color_identity": [
+    "W",
+    "U"
+  ],
+  "rarity": "rare",
+  "mechanics_notes": "Draft v1; artwork planned: AWA_012_Unauthorized_Transformation.png. Art direction: Student council member interrupts dramatic monster transformation with glowing DENIED seal; bewildered ordinary student emerges.. Original source status: draft_token_type_revision_proposed.",
+  "balance_notes": "Replace unsupported Student creature subtype with Human Soldier per approved token standard; verify power level of unconditional exile at instant speed for three mana with compensation. Original draft used Human Student; revised to Human Soldier under approved token standard.",
+  "artwork": {
+    "path": null,
+    "provenance": "Not generated. Planned filename: AWA_012_Unauthorized_Transformation.png",
+    "prompt": null
+  },
+  "approval": {
+    "approved_by_user": false,
+    "date": null
+  },
+  "tags": [
+    "draft-v1",
+    "art-pending",
+    "rules-review-pending"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "card-011",
+  "name": "Senpai, Notice Me!",
+  "status": "draft",
+  "version": "1",
+  "mana_cost": "{1}{W}",
+  "type_line": "Sorcery",
+  "oracle_text": "Create two 1/1 white Human Soldier creature tokens.\nCreatures you control get +0/+1 until end of turn.",
+  "flavor_text": "She finally noticed him. Unfortunately, so did the entire student council.",
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "color_identity": [
+    "W"
+  ],
+  "rarity": "uncommon",
+  "mechanics_notes": "Draft v1; artwork planned: AWA_011_Senpai_Notice_Me.png. Art direction: Nervous student with love letter before popular classmate; encouraging friends and suspicious student council observer, anime school comedy.. Original source status: draft_token_type_updated.",
+  "balance_notes": "Token type standardized to Human Soldier; thematic designation Student Soldier only. Check balance before approval.",
+  "artwork": {
+    "path": null,
+    "provenance": "Not generated. Planned filename: AWA_011_Senpai_Notice_Me.png",
+    "prompt": null
+  },
+  "approval": {
+    "approved_by_user": false,
+    "date": null
+  },
+  "tags": [
+    "draft-v1",
+    "art-pending",
+    "rules-review-pending"
+  ]
+}

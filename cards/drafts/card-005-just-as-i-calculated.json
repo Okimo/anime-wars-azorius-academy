@@ -17,8 +17,8 @@
   "mechanics_notes": "Collector number 005/040. Original image filename: dal_1.png.",
   "balance_notes": "Transcribed from user-provided draft archive; no rules or balance review performed. Rarity needs visual confirmation.",
   "artwork": {
-    "path": null,
-    "provenance": "Original image referenced by filename only; not included in this ZIP: dal_1.png",
+    "path": "artwork/drafts/AWA_005_Just_as_I_Calculated.png",
+    "provenance": "Copilot-generated card image already stored in project OneDrive. Visual in this file was generated with Microsoft Copilot.",
     "prompt": null
   },
   "approval": {
@@ -28,6 +28,6 @@
   "tags": [
     "imported-from-user-json",
     "set-040",
-    "image-not-included"
+    "artwork-linked"
   ]
 }

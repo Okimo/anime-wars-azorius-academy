@@ -2,10 +2,10 @@
   "id": "card-001",
   "name": "Cafeteria Peacekeepers",
   "status": "draft",
-  "version": "0.1",
+  "version": "0.2",
   "mana_cost": "{1}{W}",
   "type_line": "Creature — Human Soldier",
-  "oracle_text": "Vigilance\nWhen Cafeteria Peacekeepers enters, create a 1/1 white Soldier creature token.",
+  "oracle_text": "Vigilance\nWhen Cafeteria Peacekeepers enters, create a 1/1 white Human Soldier creature token.",
   "flavor_text": "",
   "power": "2",
   "toughness": "2",
@@ -14,11 +14,11 @@
     "W"
   ],
   "rarity": "uncommon",
-  "mechanics_notes": "Collector number 001/040. Original image filename: tak_to_zkusme_jestli_naraz.png.",
+  "mechanics_notes": "Collector number 001/040. Original image filename: tak_to_zkusme_jestli_naraz.png. Rules text standardized to Human Soldier token; existing printed PNG remains unchanged.",
   "balance_notes": "Transcribed from user-provided draft archive; no rules or balance review performed. Rarity needs visual confirmation.",
   "artwork": {
-    "path": null,
-    "provenance": "Original image referenced by filename only; not included in this ZIP: tak_to_zkusme_jestli_naraz.png",
+    "path": "artwork/drafts/AWA_001_Cafeteria_Peacekeepers.png",
+    "provenance": "Copilot-generated card image already stored in project OneDrive. Visual in this file was generated with Microsoft Copilot.",
     "prompt": null
   },
   "approval": {
@@ -28,6 +28,7 @@
   "tags": [
     "imported-from-user-json",
     "set-040",
-    "image-not-included"
+    "artwork-linked",
+    "token-text-standardized-art-pending-revision"
   ]
 }

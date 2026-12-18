@@ -1,17 +1,28 @@
 # Project status
 
 Updated: 2026-12-18
+Archive version: **0.3**
+Update number: **003** (Draft v1 cards 009–012 and Student Soldier token standard)
 
 ## Current phase
-Eight user-supplied card concepts (001–008 of planned 040) archived as individual draft JSON files. Artwork not yet imported.
+- Main set target: **40 unique cards** (white, blue, Azorius; Commander-oriented).
+- Draft card records: **12** (001–012), including four new Draft v1 records 009–012.
+- Finalized card records: **0**.
+- Existing draft card images: **8** (001–008, in `artwork/drafts/`).
+- Card images pending: **4** (009–012).
+- Student Soldier token art concepts approved: **4**; token images generated: **0**.
+- Main-set slots not yet drafted: **28**.
+- Student Soldier tokens are supplemental and excluded from the 40-card total.
 
-## Counts in this batch
-- Draft card records: 8
-- Finalized card records: 0
-- Artwork files supplied: 0
+## Approved design standard
+Use **1/1 white Human Soldier creature token** in rules text. **Student Soldier** is the thematic visual designation, not a creature subtype. See `project/tokens/student-soldier-standard.md`.
 
-## Next tasks
-1. Upload or link the original artwork files.
-2. Review rarity and visual transcription against images.
-3. Review MTG rules text, balance and color identity in MtG Deck.
-4. Mark a card finalized only after explicit user approval.
+## Review queue
+1. Resolve 009 combat-survival trigger timing and rules wording before final artwork.
+2. Review 010–012 for templating and balance; 012 has a proposed Human Soldier correction applied to the working draft.
+3. Keep original 001 and 007 PNGs unchanged until final artwork/text review.
+4. Generate 009–012 art and four distinct token images later; do not treat planned filenames as existing files.
+5. Explicit user approval required before moving any card to `finalized`.
+
+## Storage
+OneDrive is the working copy; GitHub is the versioned archive. This ZIP is a patch and does not contain unchanged files or existing artwork.

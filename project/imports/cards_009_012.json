@@ -1,0 +1,41 @@
+{
+  "project": "Anime Wars: Azorius Academy",
+  "status": "draft_v1_not_final",
+  "cards": [
+    {
+      "id": "009", "name": "The Unbreakable Protagonist", "filename_planned": "AWA_009_The_Unbreakable_Protagonist.png", "mana_cost": "{2}{W}", "colors": ["W"], "rarity": "Rare", "type_line": "Legendary Creature — Human Warrior", "power": "2", "toughness": "3",
+      "draft_rules_text": "First strike\nWhenever The Unbreakable Protagonist survives combat, put a +1/+1 counter on it.\nRemove two +1/+1 counters from The Unbreakable Protagonist: It gains indestructible until end of turn.",
+      "flavor_text": "You should have finished me when you had the chance.",
+      "art_direction": "Anime shonen protagonist in torn academy uniform rising from ruined arena, gold energy and silhouettes of friends behind.",
+      "balance_notes": "Survives combat is not final rules wording; the later suggested 'if it survives combat, at end of combat' is also not finalized. Rewrite and verify trigger timing before generating final card. Removing counters as a cost is workable.",
+      "status": "draft_needs_rules_revision", "art_status": "not_generated"
+    },
+    {
+      "id": "010", "name": "The Forbidden Library", "filename_planned": "AWA_010_The_Forbidden_Library.png", "mana_cost": "{2}{U}", "colors": ["U"], "rarity": "Uncommon", "type_line": "Enchantment",
+      "draft_rules_text": "Whenever you cast your second spell each turn, draw a card. This ability triggers only once each turn.\nAt the beginning of your end step, if you have seven or more cards in hand, scry 1.",
+      "flavor_text": "Knowledge is power. Unauthorized knowledge is detention.",
+      "art_direction": "Immense enchanted library with seemingly endless shelves; a student secretly reads a forbidden tome while a strict librarian watches.",
+      "balance_notes": "Review repetitive once-per-turn sentence for redundancy; test card advantage in spell-heavy decks.",
+      "status": "draft_needs_review", "art_status": "not_generated"
+    },
+    {
+      "id": "011", "name": "Senpai, Notice Me!", "filename_planned": "AWA_011_Senpai_Notice_Me.png", "mana_cost": "{1}{W}", "colors": ["W"], "rarity": "Uncommon", "type_line": "Sorcery",
+      "draft_rules_text_original": "Create two 1/1 white Human Student creature tokens.\nCreatures you control get +0/+1 until end of turn.",
+      "approved_token_type_revision": "Create two 1/1 white Human Soldier creature tokens.",
+      "draft_rules_text_current": "Create two 1/1 white Human Soldier creature tokens.\nCreatures you control get +0/+1 until end of turn.",
+      "flavor_text": "She finally noticed him. Unfortunately, so did the entire student council.",
+      "art_direction": "Nervous student with love letter before popular classmate; encouraging friends and suspicious student council observer, anime school comedy.",
+      "balance_notes": "Token type standardized to Human Soldier; thematic designation Student Soldier only. Check balance before approval.",
+      "status": "draft_token_type_updated", "art_status": "not_generated"
+    },
+    {
+      "id": "012", "name": "Unauthorized Transformation", "filename_planned": "AWA_012_Unauthorized_Transformation.png", "mana_cost": "{1}{W}{U}", "colors": ["W", "U"], "rarity": "Rare", "type_line": "Instant",
+      "draft_rules_text": "Exile target creature. Its controller creates a 1/1 white Human Student creature token.",
+      "proposed_rules_compatible_revision": "Exile target creature. Its controller creates a 1/1 white Human Soldier creature token.",
+      "flavor_text": "Your final form has not been approved by the student council.",
+      "art_direction": "Student council member interrupts dramatic monster transformation with glowing DENIED seal; bewildered ordinary student emerges.",
+      "balance_notes": "Replace unsupported Student creature subtype with Human Soldier per approved token standard; verify power level of unconditional exile at instant speed for three mana with compensation.",
+      "status": "draft_token_type_revision_proposed", "art_status": "not_generated"
+    }
+  ]
+}

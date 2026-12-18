@@ -1,0 +1,27 @@
+{
+  "project": "Anime Wars: Azorius Academy",
+  "record_type": "token_art_variants",
+  "status": "approved_concept_art_pending",
+  "token": {
+    "rules_name": "Human Soldier",
+    "thematic_name": "Student Soldier",
+    "color": "W",
+    "power": "1",
+    "toughness": "1",
+    "rules_text": "",
+    "rules_compatible": true,
+    "counts_toward_main_set": false
+  },
+  "visual_standard": {
+    "style": "Original anime fantasy, consistent white/navy/gold academy uniform, crest and equipment",
+    "layout": "MTG-inspired token frame, title/type/1-1 allowed, no ability/rules text box",
+    "reference_usage": "Layout inspiration only; no copying of reference artwork"
+  },
+  "variants": [
+    {"id": "TOKEN-01", "name": "Academy Recruit", "filename": "AWA_Token_Student_Soldier_01.png", "concept": "Nervous but determined novice with small shield", "art_status": "pending"},
+    {"id": "TOKEN-02", "name": "Council Guardian", "filename": "AWA_Token_Student_Soldier_02.png", "concept": "Disciplined student in white/navy uniform with gold shield", "art_status": "pending"},
+    {"id": "TOKEN-03", "name": "Friendship Defender", "filename": "AWA_Token_Student_Soldier_03.png", "concept": "Student protecting classmates with a magical barrier", "art_status": "pending"},
+    {"id": "TOKEN-04", "name": "Elite Prefect", "filename": "AWA_Token_Student_Soldier_04.png", "concept": "Confident student council guard with magical weapon", "art_status": "pending"}
+  ],
+  "affected_cards": ["AWA_001", "AWA_007", "AWA_011"]
+}
