@@ -1,0 +1,27 @@
+{
+  "id": "card-001",
+  "name": "REPLACE WITH CARD NAME",
+  "status": "draft",
+  "version": "0.1",
+  "mana_cost": "",
+  "type_line": "REPLACE WITH TYPE LINE",
+  "oracle_text": "",
+  "flavor_text": "",
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "color_identity": [],
+  "rarity": "undecided",
+  "mechanics_notes": "",
+  "balance_notes": "",
+  "artwork": {
+    "path": null,
+    "provenance": "Not yet generated or supplied",
+    "prompt": null
+  },
+  "approval": {
+    "approved_by_user": false,
+    "date": null
+  },
+  "tags": []
+}
