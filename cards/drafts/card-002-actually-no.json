@@ -1,0 +1,33 @@
+{
+  "id": "card-002",
+  "name": "Actually, No",
+  "status": "draft",
+  "version": "0.1",
+  "mana_cost": "{U}{U}",
+  "type_line": "Instant",
+  "oracle_text": "Counter target spell.",
+  "flavor_text": "",
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "color_identity": [
+    "U"
+  ],
+  "rarity": "uncommon",
+  "mechanics_notes": "Collector number 002/040. Original image filename: po_vygenerovn_obrzku_m.png.",
+  "balance_notes": "Transcribed from user-provided draft archive; no rules or balance review performed. Rarity needs visual confirmation.",
+  "artwork": {
+    "path": null,
+    "provenance": "Original image referenced by filename only; not included in this ZIP: po_vygenerovn_obrzku_m.png",
+    "prompt": null
+  },
+  "approval": {
+    "approved_by_user": false,
+    "date": null
+  },
+  "tags": [
+    "imported-from-user-json",
+    "set-040",
+    "image-not-included"
+  ]
+}

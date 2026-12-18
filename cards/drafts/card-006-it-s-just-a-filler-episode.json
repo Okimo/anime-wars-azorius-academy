@@ -1,0 +1,34 @@
+{
+  "id": "card-006",
+  "name": "It's Just a Filler Episode",
+  "status": "draft",
+  "version": "0.1",
+  "mana_cost": "{W}{U}",
+  "type_line": "Instant",
+  "oracle_text": "Exile target creature you control, then return it to the battlefield under its owner’s control.",
+  "flavor_text": "Don’t worry. Nothing important happens in this episode.",
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "color_identity": [
+    "W",
+    "U"
+  ],
+  "rarity": "uncommon",
+  "mechanics_notes": "Collector number 006/040. Original image filename: me_prosm_zkusit_vygenero.png.",
+  "balance_notes": "Transcribed from user-provided draft archive; no rules or balance review performed. Rarity needs visual confirmation.",
+  "artwork": {
+    "path": null,
+    "provenance": "Original image referenced by filename only; not included in this ZIP: me_prosm_zkusit_vygenero.png",
+    "prompt": null
+  },
+  "approval": {
+    "approved_by_user": false,
+    "date": null
+  },
+  "tags": [
+    "imported-from-user-json",
+    "set-040",
+    "image-not-included"
+  ]
+}

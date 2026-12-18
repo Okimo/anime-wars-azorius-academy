@@ -3,18 +3,15 @@
 Updated: 2026-12-18
 
 ## Current phase
-Repository scaffold created. Existing card designs from the **MtG Deck** chat have **not yet been imported**.
+Eight user-supplied card concepts (001–008 of planned 040) archived as individual draft JSON files. Artwork not yet imported.
 
-## Counts
-- Draft card JSON files: 0
-- Finalized card JSON files: 0
-- Artwork files: 0
+## Counts in this batch
+- Draft card records: 8
+- Finalized card records: 0
+- Artwork files supplied: 0
 
 ## Next tasks
-1. Collect the actual card designs and images from MtG Deck.
-2. Convert them into the common JSON format without inventing missing fields.
-3. Obtain explicit final/draft status for each.
-4. Publish files and update this status document.
-
-## Open decisions
-See `project/vision.md`.
+1. Upload or link the original artwork files.
+2. Review rarity and visual transcription against images.
+3. Review MTG rules text, balance and color identity in MtG Deck.
+4. Mark a card finalized only after explicit user approval.

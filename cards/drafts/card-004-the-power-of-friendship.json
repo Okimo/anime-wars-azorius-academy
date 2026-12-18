@@ -1,0 +1,33 @@
+{
+  "id": "card-004",
+  "name": "The Power of Friendship",
+  "status": "draft",
+  "version": "0.1",
+  "mana_cost": "{1}{W}",
+  "type_line": "Instant",
+  "oracle_text": "Target creature you control gains indestructible until end of turn.",
+  "flavor_text": "Cue the flashbacks.",
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "color_identity": [
+    "W"
+  ],
+  "rarity": "uncommon",
+  "mechanics_notes": "Collector number 004/040. Original image filename: dal.png.",
+  "balance_notes": "Transcribed from user-provided draft archive; no rules or balance review performed. Rarity needs visual confirmation.",
+  "artwork": {
+    "path": null,
+    "provenance": "Original image referenced by filename only; not included in this ZIP: dal.png",
+    "prompt": null
+  },
+  "approval": {
+    "approved_by_user": false,
+    "date": null
+  },
+  "tags": [
+    "imported-from-user-json",
+    "set-040",
+    "image-not-included"
+  ]
+}

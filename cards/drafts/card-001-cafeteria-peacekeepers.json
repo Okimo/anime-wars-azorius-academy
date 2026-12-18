@@ -1,0 +1,33 @@
+{
+  "id": "card-001",
+  "name": "Cafeteria Peacekeepers",
+  "status": "draft",
+  "version": "0.1",
+  "mana_cost": "{1}{W}",
+  "type_line": "Creature — Human Soldier",
+  "oracle_text": "Vigilance\nWhen Cafeteria Peacekeepers enters, create a 1/1 white Soldier creature token.",
+  "flavor_text": "",
+  "power": "2",
+  "toughness": "2",
+  "loyalty": null,
+  "color_identity": [
+    "W"
+  ],
+  "rarity": "uncommon",
+  "mechanics_notes": "Collector number 001/040. Original image filename: tak_to_zkusme_jestli_naraz.png.",
+  "balance_notes": "Transcribed from user-provided draft archive; no rules or balance review performed. Rarity needs visual confirmation.",
+  "artwork": {
+    "path": null,
+    "provenance": "Original image referenced by filename only; not included in this ZIP: tak_to_zkusme_jestli_naraz.png",
+    "prompt": null
+  },
+  "approval": {
+    "approved_by_user": false,
+    "date": null
+  },
+  "tags": [
+    "imported-from-user-json",
+    "set-040",
+    "image-not-included"
+  ]
+}

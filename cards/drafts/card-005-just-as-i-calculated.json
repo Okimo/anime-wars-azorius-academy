@@ -1,0 +1,33 @@
+{
+  "id": "card-005",
+  "name": "Just as I Calculated",
+  "status": "draft",
+  "version": "0.1",
+  "mana_cost": "{2}{U}",
+  "type_line": "Instant",
+  "oracle_text": "Draw two cards, then discard a card.",
+  "flavor_text": "Naturally, I planned for the cat.",
+  "power": null,
+  "toughness": null,
+  "loyalty": null,
+  "color_identity": [
+    "U"
+  ],
+  "rarity": "uncommon",
+  "mechanics_notes": "Collector number 005/040. Original image filename: dal_1.png.",
+  "balance_notes": "Transcribed from user-provided draft archive; no rules or balance review performed. Rarity needs visual confirmation.",
+  "artwork": {
+    "path": null,
+    "provenance": "Original image referenced by filename only; not included in this ZIP: dal_1.png",
+    "prompt": null
+  },
+  "approval": {
+    "approved_by_user": false,
+    "date": null
+  },
+  "tags": [
+    "imported-from-user-json",
+    "set-040",
+    "image-not-included"
+  ]
+}

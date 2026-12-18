@@ -1,0 +1,33 @@
+{
+  "id": "card-008",
+  "name": "The 300 IQ Strategist",
+  "status": "draft",
+  "version": "0.1",
+  "mana_cost": "{2}{U}{U}",
+  "type_line": "Legendary Creature — Human Wizard",
+  "oracle_text": "The 300 IQ Strategist’s power and toughness are each equal to the number of cards in your hand.\nWhenever you draw your second card each turn, scry 1.",
+  "flavor_text": "The cat was a calculated risk.",
+  "power": "*",
+  "toughness": "*",
+  "loyalty": null,
+  "color_identity": [
+    "U"
+  ],
+  "rarity": "rare",
+  "mechanics_notes": "Collector number 008/040. Original image filename: dobe_tak_me_vygenerovat.png.",
+  "balance_notes": "Transcribed from user-provided draft archive; no rules or balance review performed. Rarity needs visual confirmation.",
+  "artwork": {
+    "path": null,
+    "provenance": "Original image referenced by filename only; not included in this ZIP: dobe_tak_me_vygenerovat.png",
+    "prompt": null
+  },
+  "approval": {
+    "approved_by_user": false,
+    "date": null
+  },
+  "tags": [
+    "imported-from-user-json",
+    "set-040",
+    "image-not-included"
+  ]
+}
